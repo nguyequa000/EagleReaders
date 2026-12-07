@@ -21,6 +21,10 @@ Core features:
 
 ## Installation Instructions
 
+To install the app on Android, download **StorySprout-v1.0.apk** from **Assets** on the [v1.0 release page](https://github.com/nguyequa000/EagleReaders/releases/tag/v1.0) and open the downloaded file.
+
+To build the app from source, follow the steps below.
+
 1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install) (Dart SDK `^3.11.4` or newer).
 2. Clone this repository and install dependencies:
    ```
